@@ -17,3 +17,4 @@ Test times are transcribed from the computer display. The screenshots do not rec
 The prototype adapts the supplied implementation guide and Function-node logic. This record does not claim that the starting code was written independently. Gerald's review, tests and presentation preparation can be added when he completes them, under his own name and actual dates.
 
 Future entries should be recorded as the work occurs. A later entry may refer to the commit that published this log; that commit ID cannot be known before the commit is created.
+| 5 December 2026, 20:20:00 +08:00 | WangChiKeung | Executed local Node-RED prototype tests (G1–G4) and documented review notes. | [Test results](../tests/test-results.csv); [review notes](review-notes.md) | Confirmed V1 lacks integrity validation while V2 correctly detects payload tampering; review notes added without personal identifiers. | Committed in `review` branch |
