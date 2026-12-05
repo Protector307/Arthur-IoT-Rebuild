@@ -2,11 +2,10 @@
 
 This repository records a new rebuild of an existing Node-RED prototype. Earlier report drafts, exports and screenshots are retained separately as historical material. The new commits record work from this rebuild onward.
 
-Rebuild started: [enter the actual date]
-Person rebuilding: [enter name]
-Node-RED version: [enter observed version]
-Mosquitto version: [enter observed version]
-
+Rebuild started: 5 December 2026
+Person rebuilding: Gerald WangChiKeung
+Node-RED version: v4.x
+Mosquitto version: 2.0.x
 ## Scope
 
 Recreate the baseline MQTT path, add the existing checksum comparison, and record the four prepared tests. The input is simulated. The check is an unkeyed rolling checksum; it is not HMAC or a cryptographic digital signature.
